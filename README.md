@@ -6,7 +6,9 @@
 
 ## Açmak
 
-Tek dosyalık web sunumu: `index.html` dosyasını tarayıcıda açman yeterli.
+**Canlı sunum:** https://cemilcanoz.github.io/ai-second-brain-sunum/
+
+Ya da `index.html` dosyasını tarayıcıda aç.
 
 - `→` / `←` veya tıklama: sonraki / önceki adım
 - Sağ alttaki **Tam ekran** düğmesi
